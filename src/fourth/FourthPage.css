@@ -1,0 +1,143 @@
+.team-page {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    padding: 140px 40px 0 40px;
+    margin: 70px 70px 0 70px;
+
+    position: relative;
+    z-index: 100;
+}
+.left-side {
+    display: flex;
+    flex-direction: column;
+}
+.u-title {
+    font-size: 18px;
+}
+
+.meet-button {
+    width: 150px;
+    height: 40px;
+    background-color: black;
+    border-radius: 10px;
+
+    margin-top: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 20px;
+}
+.team-container {
+    width: 90%;
+    height: 400px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+}
+.team-card {
+    height:100%;
+    width: 32%;
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.team-image-placeholder {
+    width: 90%;
+    height: 200px;
+    background-color: aquamarine;
+    border-radius: 30px;
+}
+.team-card:nth-child(1) .team-image-placeholder {
+    background-image: url('src/assets/8.png');
+    background-size: cover;
+    background-position: center;
+}
+.team-card:nth-child(2) .team-image-placeholder {
+    background-image: url('src/assets/9.png');
+    background-size: cover;
+    background-position: center;
+}
+.team-card:nth-child(3) .team-image-placeholder {
+    background-image: url('src/assets/10.png');
+    background-size: cover;
+    background-position: center;
+}
+.name {
+    padding: 20px 0 0 0 ;
+    font-size: 24px;
+}
+.job {
+    color: gray;
+    margin-top: 10px;
+    font-size: 16px;
+}
+.circles {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px;
+    gap: 5px;
+}
+
+.source {
+    width: 25px;
+    height: 25px;
+    background-color: rgb(113, 91, 255);
+    border-radius: 100%;
+}
+.background-figure {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50vw; 
+  height: 100vh;
+  background-color: blueviolet;
+  clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+  transform: translateX(100px);
+  z-index: -1;
+}
+@media (max-width: 480px){
+    .team-page {
+       display: flex;
+       flex-direction: column;
+       padding: 0;
+       margin: 30px;
+    }
+    .team-container {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+
+    margin-top: 20px;
+    }
+    .team-card {
+        height:100%;
+        width:100%;
+        background-color: white;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .background-figure {
+        display: none;
+    }
+    .team-image-placeholder {
+        height: 300px;
+    }
+}

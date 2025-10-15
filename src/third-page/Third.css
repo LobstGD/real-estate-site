@@ -1,0 +1,144 @@
+.popular-property {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 40px 0 40px;
+    margin: 30px 70px 0 70px;
+}
+.properties {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.prop {
+    width: 400px;
+    height: 440px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    border-radius: 10px;
+    margin: 80px 30px 20px 0;
+
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+}
+.prop:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(92, 80, 255, 0.4);
+}
+.prop-placeholder {
+    width: 100%;
+    height: 230px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.properties .prop:nth-child(1) .prop-placeholder {
+    background-image: url('src/assets/5.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.properties .prop:nth-child(2) .prop-placeholder {
+    background-image: url('src/assets/6.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.properties .prop:nth-child(3) .prop-placeholder {
+    background-image: url('src/assets/7.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 40px;
+    padding: 30px 20px 30px 30px;
+}
+.f-column {
+    display: flex;
+    justify-content: space-between;
+}
+.price {
+    width: 150px;
+    height: 40px;
+    background-color: rgb(113, 91, 255);
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transform: translateY(-3px);
+}
+
+.price-text {
+    font-size: 14px;
+    color: white;
+}
+.s-column {
+    margin-top: 20px;
+}
+.s-text {
+    font-size: 14px;
+}
+.t-column {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 20px;
+}
+
+.get-now {
+    width: 150px;
+    height: 40px;
+    background-color: black;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+.get-text {
+    font-size: 14px;
+}
+@media (max-width: 480px) {
+  .popular-property {
+    padding: 0;               /* убираем внутренние отступы */
+    margin: 0;                /* убираем внешние */
+    overflow: hidden;
+  }
+
+  .properties {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;              /* включаем горизонтальный скролл */
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory; /* плавное прилипание карточек */
+    -webkit-overflow-scrolling: touch; /* плавность на iOS */
+    gap: 20px;                     /* расстояние между карточками */
+    padding: 40px 20px;            /* немного воздуха внутри контейнера */
+    width: 100vw;                  /* растягиваем на всю ширину экрана */
+    justify-content: flex-start;
+    box-sizing: border-box;
+  }
+
+  .prop {
+    flex: 0 0 340px; /* фикс ширина карточек */
+    height: 360px;
+    scroll-snap-align: start;
+    margin: 0; /* убираем большие внешние отступы */
+  }
+
+  /* убираем полосу прокрутки */
+  .properties::-webkit-scrollbar {
+    display: none;
+  }
+}

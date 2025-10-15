@@ -1,0 +1,102 @@
+.header {
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    color: gray;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 50px;
+    position: relative;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: row;
+}
+
+.nav {
+    margin-left: 60px;
+}
+
+.fra-choose {
+    width: 200px;
+    height: 50px;
+    background-color: orange;
+    border-radius: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.frachoose {
+    color: white;
+}
+.fra-choose:hover {
+  background: #ff6a00;
+  color: #ff6a00;
+  border-color: #ff6a00;
+}
+
+
+.property {
+    margin-left: 60px;
+}
+/* Скрываем гамбургер и мобильное меню на больших экранах */
+.burger,
+.mobile-menu {
+  display: none;
+}
+
+/* Мобильный хедер */
+@media (max-width: 1060px) {
+  .navigation,
+  .fra-choose {
+    display: none; /* скрываем ссылки и кнопку */
+  }
+
+  .burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25px;
+    height: 20px;
+    cursor: pointer;
+    margin-right: 20px;
+  }
+
+  .burger span {
+    height: 3px;
+    width: 100%;
+    background-color: gray;
+    border-radius: 2px;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100px; /* сразу под хедером */
+    right: 0;
+    width: 200px;
+    background-color: white;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    padding: 20px;
+    z-index: 100;
+  }
+
+  .mobile-menu h3 {
+    margin-bottom: 15px;
+    cursor: pointer;
+  }
+}
+@media (max-width: 768px){
+    .property {
+      margin: 0;
+    }
+    .header {
+      padding: 30px;
+    }
+}
